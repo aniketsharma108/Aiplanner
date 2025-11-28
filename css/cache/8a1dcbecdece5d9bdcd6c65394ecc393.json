@@ -1,0 +1,446 @@
+{
+  "search_metadata": {
+    "id": "680205a67c4e2b3f44f42b9b",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/efdd02b455f06b69/680205a67c4e2b3f44f42b9b.json",
+    "created_at": "2025-04-18 07:56:22 UTC",
+    "processed_at": "2025-04-18 07:56:22 UTC",
+    "google_local_url": "https://www.google.com/search?q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&tbm=lcl",
+    "raw_html_file": "https://serpapi.com/searches/efdd02b455f06b69/680205a67c4e2b3f44f42b9b.html",
+    "total_time_taken": 1.92
+  },
+  "search_parameters": {
+    "engine": "google_local",
+    "q": "restaurants in Mumbai, Maharashtra, India",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "local_results": [
+    {
+      "position": 1,
+      "rating": 4.7,
+      "reviews": 4200,
+      "reviews_original": "(4.2K)",
+      "price": "₹2,000+",
+      "description": "Modern Indian fine-dining restaurant",
+      "lsig": "AB86z5Vwpiq1jsGVkvuQP7QRXARt",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb9303c6678529c20827dbf42402ac80e815bbe0f4cac08810.jpeg",
+      "place_id": "1406840913519210867",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=1406840913519210867&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.06354,
+        "longitude": 72.857605
+      },
+      "title": "Trèsind Mumbai",
+      "type": "Fine Dining",
+      "address": "Ground Floor Inspire BKC E"
+    },
+    {
+      "position": 2,
+      "rating": 4.5,
+      "reviews": 11000,
+      "reviews_original": "(11K)",
+      "price": "₹₹₹",
+      "description": "Creative Indian cuisine & cocktails",
+      "lsig": "AB86z5WArn65P37bT_OhZrsiotE2",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb971008b3da26a8bcc8f8439f38ddf61f5ce1e59897fddc81.jpeg",
+      "place_id": "7371392037146984617",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=7371392037146984617&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.003244,
+        "longitude": 72.827576
+      },
+      "title": "The Bombay Canteen",
+      "type": "Modern Indian restaurant",
+      "address": "Unit-1, Process House, S.B. Road, Kamala Mills, Near Radio Mirchi Office Lower"
+    },
+    {
+      "position": 3,
+      "rating": 4.7,
+      "reviews": 2500,
+      "reviews_original": "(2.5K)",
+      "price": "₹2,000+",
+      "description": "All-day restaurant in an upscale hotel",
+      "lsig": "AB86z5UvHCkYBOEJkZwuZGCqCxeA",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb99cee1da89a55a1d6e8659645dc66a1895a1794cea9f1086.jpeg",
+      "place_id": "15947728399232374186",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=15947728399232374186&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.103941,
+        "longitude": 72.86962
+      },
+      "title": "Peshwa Pavilion",
+      "type": "North Indian",
+      "address": "International Airport, Itc Maratha, Chhatrapati Shivaji Maharaj Int'l Airport Rd"
+    },
+    {
+      "position": 4,
+      "rating": 4.4,
+      "reviews": 4100,
+      "reviews_original": "(4.1K)",
+      "price": "₹₹₹",
+      "lsig": "AB86z5U4nRe-FE6KwHZS5MahkkZz",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebc23451bb81b213ebe49c09ff804029a01e86d12b4103134b.jpeg",
+      "service_options": {
+        "dine_in": true,
+        "takeaway": true,
+        "no_contact_delivery": true
+      },
+      "place_id": "3932139302901221847",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=3932139302901221847&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.981064,
+        "longitude": 72.81727
+      },
+      "title": "Gallops Restaurant",
+      "type": "Fine Dining",
+      "address": "Gate no 1, Inside Mahalaxmi Racecourse, Via, Keshavrao Khadye Marg"
+    },
+    {
+      "position": 5,
+      "rating": 4.5,
+      "reviews": 9900,
+      "reviews_original": "(9.9K)",
+      "price": "₹2,000+",
+      "description": "High end international Chinese chain",
+      "lsig": "AB86z5V72bd-Av4Me5X0iBtq-lQ0",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb823ae1ecc240bf3348c13588aa54661f0f4e3e6a69d0d341.jpeg",
+      "place_id": "8365153741111481525",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=8365153741111481525&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.060913,
+        "longitude": 72.86296
+      },
+      "title": "Yauatcha Mumbai",
+      "type": "Chinese",
+      "address": "Raheja Tower"
+    },
+    {
+      "position": 6,
+      "rating": 4.3,
+      "reviews": 5200,
+      "reviews_original": "(5.2K)",
+      "price": "₹₹₹",
+      "description": "Trendy modern Indian restaurant",
+      "lsig": "AB86z5WxxSEWUpAJMI43wvRGuQe1",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb769fac56f0da41ab7d3cb5921e6f5d180f3afcd15ffaba4f.jpeg",
+      "place_id": "10445196577636293164",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=10445196577636293164&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.059372,
+        "longitude": 72.8652
+      },
+      "title": "Butterfly High",
+      "type": "Modern Indian restaurant",
+      "address": "Unit no. 4, Ground Floor, Jet Airways Godrej BKC, G Block, next to MCA"
+    },
+    {
+      "position": 7,
+      "rating": 4.5,
+      "reviews": 3700,
+      "reviews_original": "(3.7K)",
+      "price": "₹₹₹₹",
+      "description": "Luxe hotel's contemporary Indian eatery",
+      "lsig": "AB86z5XHwy3FLyLPqWpw2huu8iNp",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebdbd76f1daddfbfe2e53d717ee270e84c2edf36746c5b40be.jpeg",
+      "place_id": "11227551857994205219",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=11227551857994205219&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.926798,
+        "longitude": 72.82034
+      },
+      "title": "Ziya Restaurant",
+      "type": "North Indian",
+      "address": "The Oberoi, Mumbai"
+    },
+    {
+      "position": 8,
+      "rating": 4.2,
+      "reviews": 2600,
+      "reviews_original": "(2.6K)",
+      "price": "₹₹₹",
+      "description": "Elegant, homey Modern Indian eatery",
+      "lsig": "AB86z5VgdzDVi6_0sHQs4KI7lGwG",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebbd25d980228d028b4deb65e0dd8515754232c49a72097e89.jpeg",
+      "place_id": "9713951399792405570",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=9713951399792405570&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.06679,
+        "longitude": 72.830284
+      },
+      "title": "Veranda Bandra - Modern Indian Restaurant & Rooftop Bar",
+      "type": "Modern Indian restaurant",
+      "address": "331, Doctor BR Ambedkar Road, Pali Hill"
+    },
+    {
+      "position": 9,
+      "rating": 4.6,
+      "reviews": 2000,
+      "reviews_original": "(2K)",
+      "price": "₹₹₹",
+      "description": "Global dining in a luxury hotel",
+      "lsig": "AB86z5U1EXZApChYpW56YztfcP6A",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb336a204b0972a4e132d0d0f54e68f9599deda519c512a3b7.jpeg",
+      "place_id": "12123498223107300827",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=12123498223107300827&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.077267,
+        "longitude": 72.85094
+      },
+      "title": "Fifty Five East",
+      "type": "Buffet",
+      "address": "Vicinity, BANK OF INDIA STAR AVAS, Hotel and Residences, Grand Hyatt, Off, Western Express Hwy",
+      "hours": "Closed ⋅ Opens 7 pm"
+    },
+    {
+      "position": 10,
+      "rating": 4.7,
+      "reviews": 2100,
+      "reviews_original": "(2.1K)",
+      "price": "₹2,000+",
+      "description": "Upmarket restaurant in a luxury hotel",
+      "lsig": "AB86z5WWatp2oJIYVR21gt75khf3",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebb6f45a6e5d92b3312e3693e063dedb3d18c6b0eb23914fd4.jpeg",
+      "place_id": "17191097682566176130",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=17191097682566176130&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.067656,
+        "longitude": 72.868965
+      },
+      "title": "JYRAN - TANDOOR DINING & LOUNGE",
+      "type": "Restaurant",
+      "address": "C 57"
+    },
+    {
+      "position": 11,
+      "rating": 4.7,
+      "reviews": 1300,
+      "reviews_original": "(1.3K)",
+      "price": "₹",
+      "lsig": "AB86z5UaqZUDgIRWw7GFTOiD-Rtc",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb7dae6ab996ac372fa9dcefb3ee3355c1625bb802d25583fc.jpeg",
+      "service_options": {
+        "dine_in": true,
+        "drive_through": true,
+        "no_contact_delivery": true
+      },
+      "place_id": "17048396287233934550",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=17048396287233934550&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.933617,
+        "longitude": 72.83283
+      },
+      "title": "India restaurant",
+      "type": "North Indian",
+      "address": "Shop No.82,, Janmabhoomi Marg, Kala Ghoda, Fort"
+    },
+    {
+      "position": 12,
+      "rating": 4.7,
+      "reviews": 1000,
+      "reviews_original": "(1K)",
+      "price": "₹₹",
+      "description": "Contemporary Indian eatery in a hotel",
+      "lsig": "AB86z5WIKAupc1rG9W0UmAGxlKDr",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb120d2b56bbb521be46fed03fab48a4d660eac67d0840300b.jpeg",
+      "place_id": "18157206871245264869",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=18157206871245264869&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.09536,
+        "longitude": 72.85418
+      },
+      "title": "Namak - Indian Specialty Restaurant",
+      "type": "Hyderabadi",
+      "address": "Hotel Sahara Star, opposite Terminal 1"
+    },
+    {
+      "position": 13,
+      "rating": 4.6,
+      "reviews": 6400,
+      "reviews_original": "(6.4K)",
+      "price": "₹₹₹",
+      "description": "Goan cuisine served in a vibrant space",
+      "lsig": "AB86z5Xl4xSlzth2s-wbABHBo8-0",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb2e793c895da53a95984f516f5dcc616a8838f3a5ed30d5e5.jpeg",
+      "place_id": "17937293282269675930",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=17937293282269675930&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.059362,
+        "longitude": 72.864944
+      },
+      "title": "O Pedro - BKC",
+      "type": "Goan",
+      "address": "Jet Airways, 2, Godrej BKC, Plot No C-68"
+    },
+    {
+      "position": 14,
+      "rating": 4.5,
+      "reviews": 2000,
+      "reviews_original": "(2K)",
+      "lsig": "AB86z5VulbAkelXRyRw_j1V7qwrD",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb35ff8ef52e31856893ba14c744f0fc4375dec4eb0f27ebe3.jpeg",
+      "service_options": {
+        "dine_in": true,
+        "no_takeaway": true,
+        "no_delivery": true
+      },
+      "place_id": "16907987180705038457",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=16907987180705038457&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.065237,
+        "longitude": 72.866455
+      },
+      "title": "Indian Accent Mumbai",
+      "type": "Indian",
+      "address": "Jio World Centre, Ground Floor, Nita Mukesh Ambani Cultural Centre, C-64"
+    },
+    {
+      "position": 15,
+      "rating": 4.4,
+      "reviews": 4400,
+      "reviews_original": "(4.4K)",
+      "price": "₹₹₹",
+      "lsig": "AB86z5V7U0L0Vdc4Ot-k2ujOcz2J",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebebd5a06e8ea61087b9819dce8f1365d3686c4b0d09b2d1ff.jpeg",
+      "service_options": {
+        "dine_in": true,
+        "takeaway": true,
+        "no_contact_delivery": true
+      },
+      "place_id": "1544894457430169477",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=1544894457430169477&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.929178,
+        "longitude": 72.83433
+      },
+      "title": "Copper Chimney - Authentic Indian Restaurant In Kalaghoda, Mumbai",
+      "type": "North Indian",
+      "address": "Ground Floor, Hari Chambers, Shahid Bhagat Singh Rd"
+    },
+    {
+      "position": 16,
+      "rating": 4.5,
+      "reviews": 6000,
+      "reviews_original": "(6K)",
+      "price": "₹2,000+",
+      "description": "Stylish hub for inventive Indian cuisine",
+      "lsig": "AB86z5WWUg2WWK1C9sxMY2nDW12a",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb8d915dc6a89acc5568cc472184bb19da62c20d8cb3a0ccfe.jpeg",
+      "place_id": "14828306878109297259",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=14828306878109297259&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.069105,
+        "longitude": 72.86973
+      },
+      "title": "Masala Library by Jiggs Kalra",
+      "type": "North Indian",
+      "address": "Ground Floor, First International Financial Centre, Citi Bank Building"
+    },
+    {
+      "position": 17,
+      "rating": 4.2,
+      "reviews": 2000,
+      "reviews_original": "(2K)",
+      "lsig": "AB86z5XdiTzwLfMB6b3gPFQjKQSX",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebf8825978aeec80b8645a180fd885275bbda4ef30539616d9.jpeg",
+      "service_options": {
+        "dine_in": true,
+        "takeaway": true,
+        "no_contact_delivery": true
+      },
+      "place_id": "15806022149879567964",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=15806022149879567964&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.063538,
+        "longitude": 72.86197
+      },
+      "title": "Blah!",
+      "type": "Continental restaurant",
+      "address": "Ground Floor, G-4, The Capital"
+    },
+    {
+      "position": 18,
+      "rating": 4.4,
+      "reviews": 25000,
+      "reviews_original": "(25K)",
+      "price": "₹200–400",
+      "description": "Popular joint for South Indian bites",
+      "lsig": "AB86z5UAPBFd6QzThlaS3JezJIAk",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebad05182034271fe441f85b7ee0e313aca9561aef53f3cb96.jpeg",
+      "place_id": "17874820417322872117",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=17874820417322872117&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.02762,
+        "longitude": 72.85504
+      },
+      "title": "Cafe Madras®️",
+      "type": "South Indian",
+      "address": "GROUND FLOOR, KAMAKSHI BUILDING, 391/B, Bhaudaji Rd"
+    },
+    {
+      "position": 19,
+      "rating": 4.6,
+      "reviews": 12000,
+      "reviews_original": "(12K)",
+      "price": "₹₹₹",
+      "description": "Stylish Indian sign language restaurant",
+      "lsig": "AB86z5Vv-sN7w2P9KyVfPk1THcl8",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5eb810641a8049eab16066d96f5f0f063c5339bcd8eb2e7b351.jpeg",
+      "place_id": "17273672724559189257",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=17273672724559189257&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.119808,
+        "longitude": 72.90734
+      },
+      "title": "Mirchi & Mime",
+      "type": "Indian",
+      "address": "Transocean House, Lake Blvd Rd"
+    },
+    {
+      "position": 20,
+      "rating": 4.7,
+      "reviews": 3300,
+      "reviews_original": "(3.3K)",
+      "price": "₹2,000+",
+      "lsig": "AB86z5VSIvcNdiL0K52Dfg9YEVzi",
+      "thumbnail": "https://serpapi.com/searches/680205a67c4e2b3f44f42b9b/images/7bc17ff8aa4cd5ebe0400374748cafc2a7588cdfaa2f729ee4b784ca0e8f37e5.jpeg",
+      "service_options": {
+        "dine_in": true,
+        "takeaway": true,
+        "no_contact_delivery": true
+      },
+      "place_id": "3832685595236790971",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=3832685595236790971&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.92863,
+        "longitude": 72.832405
+      },
+      "title": "Trishna",
+      "type": "Seafood",
+      "address": "Sai Baba Mandir Marg, next to Commerce House, opp. Kalaghoda Cafe"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=20&tbm=lcl",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=20&tbm=lcl",
+      "3": "https://www.google.com/search?q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=40&tbm=lcl",
+      "4": "https://www.google.com/search?q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=60&tbm=lcl",
+      "5": "https://www.google.com/search?q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=80&tbm=lcl"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&start=20",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&start=20",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&start=40",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&start=60",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=restaurants+in+Mumbai%2C+Maharashtra%2C+India&start=80"
+    }
+  }
+}

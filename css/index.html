@@ -1,0 +1,209 @@
+<?php
+session_start();
+
+// API Keys (Replace with your own)
+$unsplash_api_key = "PjWo6RZLKNy81wIvUMG4FjNEqL_oVTj8_tVEEpUON6Q";
+$gemini_api_key = "AIzaSyA5DSLgexrpa50LDnfIJrhu6uCKza-uotU";
+
+// Get form data
+$location = isset($_POST["location"]) ? trim($_POST["location"]) : "";
+$date = isset($_POST["date"]) ? $_POST["date"] : "";
+$days = isset($_POST["days"]) ? $_POST["days"] : "";
+$people = isset($_POST["people"]) ? $_POST["people"] : "";
+$budget = isset($_POST["budget"]) ? $_POST["budget"] : "";
+
+// Check if location is empty
+if (empty($location)) {
+    echo "<h2 style='text-align:center; color:red;'>Please enter a location.</h2>";
+    exit;
+}
+
+// Function to fetch images from Unsplash
+function fetchImage($query) {
+    global $unsplash_api_key;
+    $url = "https://api.unsplash.com/search/photos?query=" . urlencode($query) . "&client_id=$unsplash_api_key";
+    $response = file_get_contents($url);
+    $data = json_decode($response, true);
+    
+    return $data['results'][0]['urls']['regular'] ?? 'https://via.placeholder.com/300';
+}
+
+// Function to fetch travel details from Gemini API
+function fetchGeminiData($prompt) {
+    global $gemini_api_key;
+    $url = "https://generativelanguage.googleapis.com/v1beta/models/gemini-1.5-pro:generateContent?key=$gemini_api_key";
+
+    $data = [
+        "contents" => [["parts" => [["text" => $prompt]]]]
+    ];
+
+    $options = [
+        "http" => [
+            "header" => "Content-Type: application/json",
+            "method" => "POST",
+            "content" => json_encode($data)
+        ]
+    ];
+
+    $context = stream_context_create($options);
+    $response = file_get_contents($url, false, $context);
+    $result = json_decode($response, true);
+
+    return isset($result["candidates"][0]["content"]["parts"][0]["text"]) ? 
+        array_filter(explode("\n", trim($result["candidates"][0]["content"]["parts"][0]["text"]))) : [];
+}
+
+// Fetch data dynamically based on user search location
+$places = fetchGeminiData("List 10 famous tourist attractions in $location with a short description.");
+$foods = fetchGeminiData("List 10 famous foods in $location with a short description.");
+$hotels = fetchGeminiData("List 10 best hotels in $location with short details.");
+$transport = fetchGeminiData("List 10 transportation options in $location.");
+
+?>
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Explore <?php echo htmlspecialchars($location); ?></title>
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    <style>
+        body {
+            font-family: 'Arial', sans-serif;
+            background-color: #f4f4f9;
+            margin: 0;
+            padding: 0;
+        }
+        h1 {
+            text-align: center;
+            color: #333;
+            margin-top: 20px;
+        }
+        .info-box {
+            text-align: center;
+            margin: 20px auto;
+            padding: 15px;
+            background: #fff;
+            max-width: 600px;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .section {
+            max-width: 1200px;
+            margin: 20px auto;
+            padding: 20px;
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+        }
+        .section-title {
+            font-size: 1.8em;
+            color: #333;
+            margin-bottom: 20px;
+            display: flex;
+            align-items: center;
+        }
+        .section-title i {
+            margin-right: 10px;
+            color: #555;
+        }
+        .grid-container {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+            padding: 10px;
+        }
+        .card {
+            background: #fff;
+            border-radius: 10px;
+            box-shadow: 0 4px 8px rgba(0, 0, 0, 0.1);
+            padding: 15px;
+            text-align: center;
+            transition: transform 0.3s ease;
+        }
+        .card:hover {
+            transform: scale(1.05);
+        }
+        .card img {
+            width: 100%;
+            height: 180px;
+            object-fit: cover;
+            border-radius: 8px;
+        }
+        .card h2 {
+            font-size: 1.2em;
+            margin: 10px 0;
+            color: #333;
+        }
+        .card p {
+            font-size: 0.9em;
+            color: #666;
+        }
+    </style>
+</head>
+<body>
+
+<h1>Explore <?php echo htmlspecialchars($location); ?></h1>
+
+<!-- User Travel Details -->
+<div class="info-box">
+    <p><strong>Date of Travel:</strong> <?php echo htmlspecialchars($date); ?></p>
+    <p><strong>Number of Days:</strong> <?php echo htmlspecialchars($days); ?></p>
+    <p><strong>People:</strong> <?php echo htmlspecialchars($people); ?></p>
+    <p><strong>Budget:</strong> ₹<?php echo htmlspecialchars($budget); ?></p>
+</div>
+
+<!-- Tourist Places Section -->
+<div class="section">
+    <div class="section-title"><i class="fas fa-map-marker-alt"></i> Tourist Places</div>
+    <div class="grid-container">
+        <?php foreach ($places as $place): ?>
+            <div class="card">
+                <img src="<?php echo fetchImage(trim($place)); ?>" alt="Tourist Place">
+                <h2><?php echo htmlspecialchars($place); ?></h2>
+            </div>
+        <?php endforeach; ?>
+    </div>
+</div>
+
+<!-- Foods Section -->
+<div class="section">
+    <div class="section-title"><i class="fas fa-utensils"></i> Foods</div>
+    <div class="grid-container">
+        <?php foreach ($foods as $food): ?>
+            <div class="card">
+                <img src="<?php echo fetchImage(trim($food)); ?>" alt="Food">
+                <h2><?php echo htmlspecialchars($food); ?></h2>
+            </div>
+        <?php endforeach; ?>
+    </div>
+</div>
+
+<!-- Hotels Section -->
+<div class="section">
+    <div class="section-title"><i class="fas fa-hotel"></i> Hotels</div>
+    <div class="grid-container">
+        <?php foreach ($hotels as $hotel): ?>
+            <div class="card">
+                <img src="<?php echo fetchImage(trim($hotel)); ?>" alt="Hotel">
+                <h2><?php echo htmlspecialchars($hotel); ?></h2>
+            </div>
+        <?php endforeach; ?>
+    </div>
+</div>
+
+<!-- Transportation Section -->
+<div class="section">
+    <div class="section-title"><i class="fas fa-bus"></i> Transportation</div>
+    <div class="grid-container">
+        <?php foreach ($transport as $vehicle): ?>
+            <div class="card">
+                <img src="<?php echo fetchImage(trim($vehicle)); ?>" alt="Transportation">
+                <h2><?php echo htmlspecialchars($vehicle); ?></h2>
+            </div>
+        <?php endforeach; ?>
+    </div>
+</div>
+
+</body>
+</html>

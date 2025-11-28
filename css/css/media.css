@@ -1,0 +1,40 @@
+@media screen and (max-width:1485) {
+    .offer{
+        width: 65%;
+    }
+}
+
+@media screen and (max-width:1373) {
+    .offer{
+        width: 72%;
+    }
+}
+
+@media screen and (max-width:1250) {
+    header{
+        width: 90%;
+    }
+    .offer{
+        width: 82%;
+    }
+    .destination{
+
+    }
+}
+
+@media screen and (max-width:1100) {
+    header{
+        width: 95%;
+    }
+    header .trip-box .search-box{
+        width: 70%;
+    }
+
+    .offer{
+        width: 95%;
+    }
+    .destination{
+        width: 60%;
+
+    }
+}

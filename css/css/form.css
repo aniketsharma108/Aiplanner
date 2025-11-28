@@ -1,0 +1,181 @@
+/* General Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: 'Roboto', sans-serif;
+}
+
+body {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    height: 100vh;
+    background: #f0f2f5;
+}
+
+.container {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    background: #ffffff;
+    padding: 40px;
+    border-radius: 12px;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+    width: 380px;
+}
+
+.form-box {
+    width: 100%;
+    padding: 20px;
+}
+
+h2 {
+    font-size: 26px;
+    margin-bottom: 15px;
+    text-align: center;
+    font-weight: 500;
+    color: #333;
+}
+
+.toggle-text {
+    text-align: center;
+    font-size: 14px;
+    color: #6c757d;
+    margin-bottom: 20px;
+}
+
+#toggle-link {
+    color: #007bff;
+    cursor: pointer;
+    font-weight: 500;
+}
+
+#toggle-link:hover {
+    text-decoration: underline;
+}
+
+.input-group {
+    display: flex;
+    flex-direction: column;
+    margin-bottom: 25px;
+}
+
+.input-field {
+    padding: 12px;
+    margin-bottom: 12px;
+    font-size: 15px;
+    border: 1px solid #ced4da;
+    border-radius: 6px;
+    background-color: #f9fafc;
+    outline: none;
+    transition: all 0.3s;
+}
+
+.input-field:focus {
+    border-color: #80bdff;
+    background-color: #fff;
+    box-shadow: 0 0 0 0.2rem rgba(0, 123, 255, 0.25);
+}
+
+.submit-btn {
+    padding: 12px;
+    font-size: 16px;
+    background-color: #007bff;
+    color: #fff;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    transition: background-color 0.3s;
+}
+
+.submit-btn:hover {
+    background-color: #0056b3;
+}
+
+.divider {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 20px 0;
+    color: #ccc;
+}
+
+.divider span {
+    background: #fff;
+    padding: 0 10px;
+}
+
+.divider:before,
+.divider:after {
+    content: "";
+    flex: 1;
+    border-bottom: 1px solid #ddd;
+}
+
+.social-login {
+    display: flex;
+    flex-direction: column;
+    width: 100%; /* Ensure buttons take full width of the container */
+    max-width: 400px; /* Optional: Limit the width for better appearance */
+    margin: auto; /* Center the social login section */
+}
+
+.social-btn {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    padding: 12px 16px; /* Adjusted padding for better sizing */
+    margin-bottom: 15px;
+    font-size: 16px;
+    border-radius: 8px; /* Slightly more rounded corners */
+    border: none;
+    cursor: pointer;
+    transition: all 0.3s ease; /* Smooth transition for all properties */
+    box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1); /* Subtle shadow for depth */
+}
+
+.google-btn {
+    background-color: #ffffff;
+    color: #757575;
+    border: 1px solid #ddd;
+}
+
+.google-btn i {
+    margin-right: 10px;
+    font-size: 18px;
+    color: #DB4437; /* Google Red */
+}
+
+.social-login a {
+    text-decoration: none; /* Removes the underline */
+    color: inherit;        /* Ensures it inherits the default color */
+}
+
+.google-btn:hover {
+    background-color: #f0f0f0;
+    border-color: #ccc;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow on hover */
+    transform: translateY(-2px); /* Lift effect on hover */
+}
+
+.facebook-btn {
+    background-color: #4267B2;
+    color: #fff;
+    border: none; /* No border for Facebook button */
+}
+
+.facebook-btn i {
+    margin-right: 10px;
+    font-size: 18px;
+}
+
+.facebook-btn:hover {
+    background-color: #365899;
+    box-shadow: 0 4px 8px rgba(0, 0, 0, 0.2); /* Shadow on hover */
+    transform: translateY(-2px); /* Lift effect on hover */
+}
+
+.hidden {
+    display: none;
+}

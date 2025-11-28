@@ -1,0 +1,118 @@
+Array
+(
+    [status] => 1
+    [message] => Success
+    [timestamp] => 1742197406598
+    [data] => Array
+        (
+            [0] => Array
+                (
+                    [dest_id] => -2114489
+                    [search_type] => city
+                    [latitude] => 19.4667
+                    [region] => Maharashtra
+                    [hotels] => 7
+                    [name] => Virār
+                    [roundtrip] => GhBjYzU2MzY0ZmJmYzAwMjYyIAAoATICZW46BXZpcmFyQABKAFAA
+                    [type] => ci
+                    [cc1] => in
+                    [dest_type] => city
+                    [city_name] => Virār
+                    [longitude] => 72.8
+                    [label] => Virār, Maharashtra, India
+                    [nr_hotels] => 7
+                    [country] => India
+                    [city_ufi] => 
+                    [lc] => en
+                )
+
+            [1] => Array
+                (
+                    [dest_id] => 11012603
+                    [search_type] => hotel
+                    [country] => India
+                    [lc] => en
+                    [city_ufi] => -2106854
+                    [longitude] => 72.7379
+                    [label] => Oblivion Stays - Kelwa Beach Mahim Palghar Saphale Vaitarna Virar, Pālghar, Maharashtra, India
+                    [nr_hotels] => 1
+                    [city_name] => Pālghar
+                    [image_url] => https://cf.bstatic.com/xdata/images/hotel/150x150/503445407.jpg?k=2584ea57ffe0d04e4f1ca8ce326de410c411ac74aeb6371ce2f91fc9f030e885&o=
+                    [cc1] => in
+                    [dest_type] => hotel
+                    [type] => ho
+                    [hotels] => 1
+                    [name] => Oblivion Stays - Kelwa Beach Mahim Palghar Saphale Vaitarna Virar
+                    [roundtrip] => GhBjYzU2MzY0ZmJmYzAwMjYyIAEoATICZW46BXZpcmFyQABKAFAA
+                    [region] => Maharashtra
+                    [latitude] => 19.665236
+                )
+
+            [2] => Array
+                (
+                    [dest_id] => 12446567
+                    [search_type] => hotel
+                    [region] => Maharashtra
+                    [latitude] => 19.475935
+                    [hotels] => 1
+                    [name] => Maurya Farms - Vasai Virar
+                    [roundtrip] => GhBjYzU2MzY0ZmJmYzAwMjYyIAIoATICZW46BXZpcmFyQABKAFAA
+                    [type] => ho
+                    [dest_type] => hotel
+                    [image_url] => https://cf.bstatic.com/xdata/images/hotel/150x150/579153128.jpg?k=0a95c31319f361a1ff183176c8ff9b121b8bc919b424f333aa7ebdf54cb0bf1f&o=
+                    [cc1] => in
+                    [city_name] => Virār
+                    [longitude] => 72.87878
+                    [label] => Maurya Farms - Vasai Virar, Virār, Maharashtra, India
+                    [nr_hotels] => 1
+                    [country] => India
+                    [city_ufi] => -2114489
+                    [lc] => en
+                )
+
+            [3] => Array
+                (
+                    [dest_id] => 4605967
+                    [search_type] => hotel
+                    [dest_type] => hotel
+                    [image_url] => https://cf.bstatic.com/xdata/images/hotel/150x150/244776081.jpg?k=1752769e8aac1d17d6234fea0657f0e0a056211cb61b41d114b6f09eabeeedc4&o=
+                    [cc1] => fr
+                    [city_name] => Arras
+                    [longitude] => 2.777156
+                    [nr_hotels] => 1
+                    [label] => Chez Fred&Vir Arras, Arras, Nord-Pas-de-Calais, France
+                    [city_ufi] => -1408524
+                    [lc] => en
+                    [country] => France
+                    [latitude] => 50.292336
+                    [region] => Nord-Pas-de-Calais
+                    [name] => Chez Fred&Vir Arras
+                    [roundtrip] => GhBjYzU2MzY0ZmJmYzAwMjYyIAMoATICZW46BXZpcmFyQABKAFAA
+                    [hotels] => 1
+                    [type] => ho
+                )
+
+            [4] => Array
+                (
+                    [dest_id] => -1477514
+                    [search_type] => city
+                    [city_name] => Virargues
+                    [cc1] => fr
+                    [dest_type] => city
+                    [country] => France
+                    [city_ufi] => 
+                    [lc] => en
+                    [longitude] => 2.90918
+                    [nr_hotels] => 0
+                    [label] => Virargues, Auvergne, France
+                    [region] => Auvergne
+                    [latitude] => 45.12499
+                    [type] => ci
+                    [hotels] => 0
+                    [name] => Virargues
+                    [roundtrip] => GhBjYzU2MzY0ZmJmYzAwMjYyIAQoATICZW46BXZpcmFyQABKAFAA
+                )
+
+        )
+
+)

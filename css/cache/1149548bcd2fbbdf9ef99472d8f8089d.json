@@ -1,0 +1,467 @@
+{
+  "search_metadata": {
+    "id": "680205a8bfc07517d7b6387e",
+    "status": "Success",
+    "json_endpoint": "https://serpapi.com/searches/5b8caace3566b3ef/680205a8bfc07517d7b6387e.json",
+    "created_at": "2025-04-18 07:56:24 UTC",
+    "processed_at": "2025-04-18 07:56:24 UTC",
+    "google_local_url": "https://www.google.com/search?q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&tbm=lcl",
+    "raw_html_file": "https://serpapi.com/searches/5b8caace3566b3ef/680205a8bfc07517d7b6387e.html",
+    "total_time_taken": 1.41
+  },
+  "search_parameters": {
+    "engine": "google_local",
+    "q": "transportation services in Mumbai, Maharashtra, India",
+    "google_domain": "google.com",
+    "hl": "en",
+    "gl": "in",
+    "device": "desktop"
+  },
+  "local_results": [
+    {
+      "position": 1,
+      "rating": 4.2,
+      "reviews": 75,
+      "reviews_original": "(75)",
+      "links": {
+        "website": "http://www.reematransport.com/",
+        "directions": "https://www.google.com/maps/dir//Unit+no.+13,+18,+Reema+Transport+Pvt.+Ltd,+Makharia+Industrial+Complex,+Off+Mahakali+Caves+Rd,+Andheri+(E,+Mumbai,+Maharashtra+400093/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c8340fffffff:0x2f7f81657ab5d9a6?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIBBAA&hl=en&gl=in"
+      },
+      "place_id": "3422596514675284390",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=3422596514675284390&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.118984,
+        "longitude": 72.86142
+      },
+      "title": "Reema Transport Pvt. Ltd",
+      "type": "Freight Forwarding Agency",
+      "years_in_business": "10+ years in business",
+      "address": "Unit no. 13, 18, Makharia Industrial Complex, Off Mahakali Caves Rd",
+      "phone": "077383 94391",
+      "hours": "Open ⋅ Closes 7:30 pm"
+    },
+    {
+      "position": 2,
+      "rating": 4.9,
+      "reviews": 21,
+      "reviews_original": "(21)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Mumbai+Goa+Transport,+02+Sethia+Nagar+Sakinaka,+Andheri+East,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c8700e3d53a5:0x2d749b0670000000?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIExAA&hl=en&gl=in"
+      },
+      "place_id": "3275413280956350464",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=3275413280956350464&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.098232,
+        "longitude": 72.888054
+      },
+      "title": "Mumbai Goa Transport",
+      "type": "Transportation service",
+      "years_in_business": "3+ years in business",
+      "address": "02 Sethia Nagar Sakinaka",
+      "phone": "070210 30295",
+      "hours": "Open ⋅ Closes 8 pm"
+    },
+    {
+      "position": 3,
+      "rating": 4.8,
+      "reviews": 28,
+      "reviews_original": "(28)",
+      "place_id": "13864110875037207177",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=13864110875037207177&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "title": "S@g@r Transport Service Mumbai",
+      "type": "Trucking company",
+      "years_in_business": "7+ years in business",
+      "phone": "093227 04083",
+      "hours": "Open ⋅ Closes 9 pm"
+    },
+    {
+      "position": 4,
+      "rating": 4.4,
+      "reviews": 31,
+      "reviews_original": "(31)",
+      "links": {
+        "website": "http://www.aadhunikroadcarrier.com/",
+        "directions": "https://www.google.com/maps/dir//Mumbai+Golden+Transport+Co.,+344,+Narshi+Natha+St,+Katha+Bazar,+Vadgadi,+Masjid+Bandar+West,+Masjid+Bandar,+Mumbai,+Maharashtra+400003/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7ce3adef03ac1:0x79125773811e68fa?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIEhAA&hl=en&gl=in"
+      },
+      "place_id": "8724131581769181434",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=8724131581769181434&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.952137,
+        "longitude": 72.83742
+      },
+      "title": "Mumbai Golden Transport Co.",
+      "type": "Transportation service",
+      "years_in_business": "10+ years in business",
+      "address": "344, Narshi Natha St",
+      "hours": "Open ⋅ Closes 9 pm"
+    },
+    {
+      "position": 5,
+      "rating": 3.8,
+      "reviews": 98,
+      "reviews_original": "(98)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Ajanta+Transport+Co.,+Datta+Mandir+Rd,+Malad+East,+Mumbai,+Maharashtra+400097/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7b6e240f541f3:0x7209bf02ef5a6a77?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIERAA&hl=en&gl=in"
+      },
+      "place_id": "8217309014440700535",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=8217309014440700535&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.190125,
+        "longitude": 72.84988
+      },
+      "title": "Ajanta Transport Co.",
+      "type": "Transportation service",
+      "years_in_business": "10+ years in business",
+      "address": "Datta Mandir Rd",
+      "phone": "022 2844 1121",
+      "hours": "Open ⋅ Closes 7 pm"
+    },
+    {
+      "position": 6,
+      "rating": 4.2,
+      "reviews": 59,
+      "reviews_original": "(59)",
+      "service_options": {
+        "on_site_services": true
+      },
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Mahabaleshwar+Mumbai+Transport+Service,+Shreepati+Castle,+Building+No-1.+'A'+Wing,+Shop+No-5,+Khetwadi+11th+Lane,+Grant+Road+East,+Grant+Road+Area,+Mumbai,+Maharashtra+400004/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7ce13f7c589fb:0x35e96ac19b795241?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIDxAA&hl=en&gl=in"
+      },
+      "place_id": "3884753533353415233",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=3884753533353415233&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.95966,
+        "longitude": 72.821434
+      },
+      "title": "Mahabaleshwar Mumbai Transport Service",
+      "type": "Transportation service",
+      "years_in_business": "10+ years in business",
+      "address": "Shreepati Castle, Building No-1. 'A' Wing, Shop No-5, Khetwadi 11th Lane, Grant Road East, Grant Road Area",
+      "phone": "022 2389 2904",
+      "hours": "Open ⋅ Closes 8 pm"
+    },
+    {
+      "position": 7,
+      "rating": 4.5,
+      "reviews": 28,
+      "reviews_original": "(28)",
+      "links": {
+        "website": "http://www.national-carriers.com/",
+        "directions": "https://www.google.com/maps/dir//Door+No.+305,+National+Carriers+Corporation+%7C+Road+Transport+to+Bangladesh+%7C+Transportation+service,+Bharat+Chambers,+52+C,+Baroda+Street,+Chinchbunder,+Masjid+(E,+Mumbai,+Maharashtra+400009/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7ce233be6a2eb:0x38ae5fea455ac74e?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIEBAA&hl=en&gl=in"
+      },
+      "place_id": "4084307371862181710",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=4084307371862181710&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.951134,
+        "longitude": 72.8401
+      },
+      "title": "National Carriers Corporation | Road Transport to Bangladesh | Transportation service",
+      "type": "Transportation service",
+      "years_in_business": "50+ years in business",
+      "address": "Door No. 305, Bharat Chambers, 52 C, Baroda Street",
+      "phone": "098334 44242",
+      "hours": "Open ⋅ Closes 6 pm"
+    },
+    {
+      "position": 8,
+      "rating": 4.5,
+      "reviews": 16,
+      "reviews_original": "(16)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Baba+Transport+Services,+A%2F1,+Sebastian+D'Souza+Lane,+90+Feet+Rd,+near+Ganesh+Temple,+Sakinaka,+Andheri+East,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c871c3faa3d3:0xee2919b402041c14?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIDhAA&hl=en&gl=in"
+      },
+      "place_id": "17161276115990617108",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=17161276115990617108&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.101635,
+        "longitude": 72.888
+      },
+      "title": "Baba Transport Services",
+      "type": "Transportation service",
+      "years_in_business": "10+ years in business",
+      "address": "A/1, Sebastian D'Souza Lane, 90 Feet Rd, near Ganesh Temple, Sakinaka, Andheri East",
+      "phone": "098929 70721",
+      "hours": "Open 24 hours"
+    },
+    {
+      "position": 9,
+      "rating": 4.5,
+      "reviews": 13,
+      "reviews_original": "(13)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//3VWW%2B3VF+Bombay+Maharashtra+Transport+Company,+Andheri+-+Ghatkopar+Link+Rd,+Subhash+Nagar,+Mohili,+Asalpha,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c90200d3ae2d:0x56ffeca4130a705c?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIDRAA&hl=en&gl=in"
+      },
+      "place_id": "6268989395761262684",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=6268989395761262684&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.095198,
+        "longitude": 72.89717
+      },
+      "title": "Bombay Maharashtra Transport Company",
+      "type": "Transportation service",
+      "years_in_business": "5+ years in business",
+      "address": "3VWW+3VF, Andheri - Ghatkopar Link Rd",
+      "phone": "098923 18664",
+      "hours": "Open ⋅ Closes 5 pm"
+    },
+    {
+      "position": 10,
+      "rating": 3.9,
+      "reviews": 80,
+      "reviews_original": "(80)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Mumbai+Surat+Transport+Service,+Godaown+no,+1,+90+Feet+Rd,+near+Tiwari+Hospital,+Saki+Naka,+Andheri,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c871cdfda787:0x992cfddbf448bd16?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQICxAA&hl=en&gl=in"
+      },
+      "place_id": "11037475907916315926",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=11037475907916315926&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.097332,
+        "longitude": 72.888
+      },
+      "title": "Mumbai Surat Transport Service",
+      "type": "Transportation service",
+      "years_in_business": "7+ years in business",
+      "address": "Andheri, Maharashtra",
+      "phone": "074981 50692",
+      "hours": "Open ⋅ Closes 8 pm"
+    },
+    {
+      "position": 11,
+      "rating": 4.5,
+      "reviews": 31,
+      "reviews_original": "(31)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Chetak+Transport+Co.,+Gala+No.+1,+Mahatma+Phule+Nagar,+Beside+Long+Life+Tiwari+Hospital,+90+Feet+Rd+Sakinaka,+Ashok+Nagar,+Andheri+East,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c87aa6b1da27:0x79685fc731572ee8?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIDBAA&hl=en&gl=in"
+      },
+      "place_id": "8748347585298116328",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=8748347585298116328&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.097271,
+        "longitude": 72.888
+      },
+      "title": "Chetak Transport Co.",
+      "type": "Trucking company",
+      "years_in_business": "10+ years in business",
+      "address": "Gala No. 1, Mahatma Phule Nagar, Beside Long Life Tiwari Hospital, 90 Feet Rd Sakinaka",
+      "phone": "089765 87648",
+      "hours": "Open ⋅ Closes 8:30 pm"
+    },
+    {
+      "position": 12,
+      "rating": 4.8,
+      "reviews": 25,
+      "reviews_original": "(25)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Gala+No+9,+Mumbai+Transport+Company,+Kailash+Complex,+behind+Center+Point+Hotel,+Purna,+Bhiwandi,+Maharashtra+421302/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7bdc1ee692891:0xb684354d47124733?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIChAA&hl=en&gl=in"
+      },
+      "place_id": "13151695417849825075",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=13151695417849825075&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.256842,
+        "longitude": 73.02502
+      },
+      "title": "Mumbai Transport Company",
+      "type": "Transportation service",
+      "years_in_business": "3+ years in business",
+      "address": "Bhiwandi, Maharashtra",
+      "phone": "088286 86060",
+      "hours": "Open ⋅ Closes 6:30 pm"
+    },
+    {
+      "position": 13,
+      "rating": 4.9,
+      "reviews": 37,
+      "reviews_original": "(37)",
+      "service_options": {
+        "on_site_services": true
+      },
+      "links": {
+        "website": "http://www.vehicleshifting.com/",
+        "directions": "https://www.google.com/maps/dir//vehicle+shifting,+Office+No+112,+Opp+Kohinoor+Society+AG+Link+Link+Road+Sakinaka,+Andheri+East,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c98ae07be673:0x6356791e824ebc38?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQICBAA&hl=en&gl=in"
+      },
+      "place_id": "7158041829694159928",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=7158041829694159928&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.099838,
+        "longitude": 72.89334
+      },
+      "title": "vehicle shifting",
+      "type": "Transportation service",
+      "years_in_business": "10+ years in business",
+      "address": "Office No 112, Opp Kohinoor Society AG Link Link Road Sakinaka",
+      "phone": "081818 11733",
+      "hours": "Open ⋅ Closes 8 pm"
+    },
+    {
+      "position": 14,
+      "rating": 3.8,
+      "reviews": 21,
+      "reviews_original": "(21)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//No.38+Ground+Floor,+mumbai+to+bangalore+transport+service,+Yashodeep+Heights,+w,+Plot+No.14+And+15+29c,+Road,+Gothivali+Village,+Rabale,+Mumbai,+Maharashtra+400701/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c0aa6fd22c7b:0x63580584c3d2abd0?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIBxAA&hl=en&gl=in"
+      },
+      "place_id": "7158477675484589008",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=7158477675484589008&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.141659,
+        "longitude": 72.997154
+      },
+      "title": "mumbai to bangalore transport service",
+      "type": "Trucking company",
+      "years_in_business": "7+ years in business",
+      "address": "No.38 Ground Floor, Yashodeep Heights, w, Plot No.14 And 15 29c, Road",
+      "hours": "Open ⋅ Closes 9:30 pm"
+    },
+    {
+      "position": 15,
+      "rating": 4.7,
+      "reviews": 18,
+      "reviews_original": "(18)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//S.k+Transport,+near+khemanand+vine+shop,+Thakkar+Bappa+Colony,+Kurla,+Mumbai,+Maharashtra+400071/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c9db304bffd7:0x9aa6b3ea672a11ac?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIFBAA&hl=en&gl=in"
+      },
+      "place_id": "11143792147309400492",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=11143792147309400492&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.05752,
+        "longitude": 72.887985
+      },
+      "title": "S.k Transport",
+      "type": "Transportation service",
+      "years_in_business": "10+ years in business",
+      "address": "near khemanand vine shop",
+      "hours": "Open 24 hours"
+    },
+    {
+      "position": 16,
+      "rating": 5.0,
+      "reviews": 15,
+      "reviews_original": "(15)",
+      "service_options": {
+        "on_site_services": true
+      },
+      "links": {
+        "website": "https://www.toplogistics.in/?utm_source=gmb_listing&utm_medium=organic",
+        "directions": "https://www.google.com/maps/dir//20,+2nd+floor,+Top+Logistics,+Eastern+Chambers,+Poona+St,+Mumbai,+Maharashtra+400009/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7cf1134566fe3:0x498ec74bcc80a6a9?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIBhAA&hl=en&gl=in"
+      },
+      "place_id": "5300392939829110441",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=5300392939829110441&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 18.955952,
+        "longitude": 72.84005
+      },
+      "title": "Top Logistics",
+      "type": "Transportation service",
+      "address": "20, 2nd floor, Eastern Chambers, Poona St",
+      "phone": "091528 02809",
+      "hours": "Open ⋅ Closes 8 pm"
+    },
+    {
+      "position": 17,
+      "rating": 4.2,
+      "reviews": 77,
+      "reviews_original": "(77)",
+      "links": {
+        "website": "http://www.ttspl.in/",
+        "directions": "https://www.google.com/maps/dir//Total+Transport+Systems+Limited,+7th+Floor,+T+Square,+Opp+Chandivali+Petrol+Pump,+Saki+Vihar+Road,+Sakinaka,+Andheri(E),+Mumbai,+Ganesh+Nagar,+Marol,+Andheri+East,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c80d9962172b:0x5b901608db34ca61?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIAxAA&hl=en&gl=in"
+      },
+      "place_id": "6597797681390996065",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=6597797681390996065&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.11232,
+        "longitude": 72.8881
+      },
+      "title": "Total Transport Systems Limited",
+      "type": "Logistics service",
+      "address": "7th Floor, T Square, Opp Chandivali Petrol Pump, Saki Vihar Road, Sakinaka, Andheri(E), Mumbai, Ganesh Nagar",
+      "phone": "022 6644 1500",
+      "hours": "Open ⋅ Closes 6:30 pm"
+    },
+    {
+      "position": 18,
+      "rating": 4.9,
+      "reviews": 10,
+      "reviews_original": "(10)",
+      "links": {
+        "website": "https://www.aptransport.org/",
+        "directions": "https://www.google.com/maps/dir//AP+TRANSPORT+SERVICES,+Bliss+Compound,+off+Nevatia+Road,+Haji+Bapu+Rd,+Malad,+Matanpur+Nagar,+Malad+East,+Mumbai,+Maharashtra+400097/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7b6fde069bb7b:0x47ff6da270197cd3?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIBRAA&hl=en&gl=in"
+      },
+      "place_id": "5187985840186948819",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=5187985840186948819&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.18246,
+        "longitude": 72.850395
+      },
+      "title": "AP TRANSPORT SERVICES",
+      "type": "Transportation service",
+      "years_in_business": "5+ years in business",
+      "address": "Bliss Compound, off Nevatia Road, Haji Bapu Rd",
+      "phone": "096640 02495",
+      "hours": "Open ⋅ Closes 7 pm"
+    },
+    {
+      "position": 19,
+      "rating": 4.7,
+      "reviews": 20,
+      "reviews_original": "(20)",
+      "links": {
+        "directions": "https://www.google.com/maps/dir//Diamond+Transport,+Link+Road+Sakinaka,+Ghatkopar+West,+Mumbai,+Maharashtra+400072/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7c870df9ba96d:0xcbb3d38853fb190c?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQICRAA&hl=en&gl=in"
+      },
+      "place_id": "14678308193008556300",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=14678308193008556300&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.100853,
+        "longitude": 72.89181
+      },
+      "title": "Diamond Transport",
+      "type": "Trucking company",
+      "years_in_business": "10+ years in business",
+      "address": "Link Road Sakinaka",
+      "phone": "098677 12707",
+      "hours": "Open ⋅ Closes 7 pm"
+    },
+    {
+      "position": 20,
+      "rating": 4.8,
+      "reviews": 32,
+      "reviews_original": "(32)",
+      "links": {
+        "website": "http://www.transportationbangalore.com/transporters-in-mumbai-thane.html",
+        "directions": "https://www.google.com/maps/dir//Maruti+Road+Transport+Carrier-Mumbai-Thane,+A+303,Gardenia+Prestige,Waghbil+Naka,+Ghodbunder+Rd,+Thane+West,+Mumbai,+Maharashtra+400615/data=!4m6!4m5!1m1!4e2!1m2!1m1!1s0x3be7bbf9a8c0ae27:0x2d8f0a7268abdf55?sa=X&ved=2ahUKEwjT9KDXjeGMAxVmw_ACHQAGKpsQ48ADegQIAhAA&hl=en&gl=in"
+      },
+      "place_id": "3282854139875024725",
+      "place_id_search": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&ludocid=3282854139875024725&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India",
+      "gps_coordinates": {
+        "latitude": 19.248587,
+        "longitude": 72.97338
+      },
+      "title": "Maruti Road Transport Carrier-Mumbai-Thane",
+      "type": "Transportation service",
+      "years_in_business": "5+ years in business",
+      "address": "A 303,Gardenia Prestige,Waghbil Naka, Ghodbunder Rd",
+      "phone": "098218 52892",
+      "hours": "Open ⋅ Closes 8 pm"
+    }
+  ],
+  "pagination": {
+    "current": 1,
+    "next": "https://www.google.com/search?q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=20&tbm=lcl",
+    "other_pages": {
+      "2": "https://www.google.com/search?q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=20&tbm=lcl",
+      "3": "https://www.google.com/search?q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=40&tbm=lcl",
+      "4": "https://www.google.com/search?q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=60&tbm=lcl",
+      "5": "https://www.google.com/search?q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&hl=en&gl=in&start=80&tbm=lcl"
+    }
+  },
+  "serpapi_pagination": {
+    "current": 1,
+    "next_link": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&start=20",
+    "next": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&start=20",
+    "other_pages": {
+      "2": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&start=20",
+      "3": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&start=40",
+      "4": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&start=60",
+      "5": "https://serpapi.com/search.json?device=desktop&engine=google_local&gl=in&google_domain=google.com&hl=en&q=transportation+services+in+Mumbai%2C+Maharashtra%2C+India&start=80"
+    }
+  }
+}

@@ -1,0 +1,28 @@
+Array
+(
+    [status] => 
+    [message] => Array
+        (
+            [0] => Array
+                (
+                    [arrival_date] => Invalid value
+                )
+
+            [1] => Array
+                (
+                    [arrival_date] => Invalid value
+                )
+
+            [2] => Array
+                (
+                    [departure_date] => Invalid value
+                )
+
+            [3] => Array
+                (
+                    [departure_date] => Invalid value
+                )
+
+        )
+
+)
